@@ -31,7 +31,7 @@
 		
         "uniqueName": "Once They Moved Like the Wind",
         "uniques": [
-			"Plains <Civilopedia link [Tutorials/Starting Bonuses]>",
+			"Plain <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"No movement cost to pillage",
 			"Units ignore terrain costs when moving into any tile with Hills <when at war>",
 			"[+10]% Strength <for [{Military} {Land}] units> <when fighting in [Enemy Land] tiles>"
