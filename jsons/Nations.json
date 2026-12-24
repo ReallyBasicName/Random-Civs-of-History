@@ -31,6 +31,7 @@
 		
         "uniqueName": "Once They Moved Like the Wind",
         "uniques": [
+			"Plains <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"No movement cost to pillage",
 			"Units ignore terrain costs when moving into any tile with Hills <when at war>",
 			"[+10]% Strength <for [{Military} {Land}] units> <when fighting in [Enemy Land] tiles>"
@@ -82,9 +83,11 @@
 		
 		"outerColor": [234, 229, 173],
 		"innerColor": [15, 115, 19],
+		"style": "Mesoamerican",
 		
         "uniqueName": "Crafts of Michoacan"
         "uniques": [
+			"Mesoamerican <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"Starts with [Mining]",
 			"[-10]% construction time for [Mine] improvements"
         ],
@@ -139,6 +142,7 @@
 
 		"uniqueName": "One Million Elephants and a White Parasol",
 		"uniques": [
+			"Southeast Asian <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"[+50]% Natural religion spread [in annexed cities]",
 			"Comment [[+1 Food] in capital for every 2 of your non-Capital cities following your religion]"
 			"[+1 Food] [in capital] <for every [2] [[{non-[Capital]} {in cities following our religion}] Cities]> <in [Your] cities> <hidden from users>"
@@ -198,6 +202,7 @@
 
 		"uniqueName": "Pearl of the Orient",
 		"uniques": [
+			"Southeast Asian <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"[+1 Faith] in cities on [Coastal] tiles <after discovering [Astronomy]>",
 			"[+10]% [Faith] [in all cities] <upon declaring friendship> <for [4] turns>",
 			"[+15]% [Culture] [in all cities] <upon entering a Golden Age> <for [4] turns>"
@@ -239,6 +244,7 @@
 
 		"uniqueName": "Father of Europe",
 		"uniques": [
+			"Germanic <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"Empire enters a [4]-turn Golden Age <upon entering a new era>",
 			"[+10]% [Culture] [in all cities connected to capital]"
 		],
@@ -280,6 +286,7 @@
 
         "uniqueName": "Ärkamisaeg",
         "uniques": [
+			"Baltic <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"[+1 Culture] from every [Forest]",
 			"[+10]% Strength <when fighting in [Friendly Land] tiles>"
 		],
@@ -332,6 +339,7 @@
 
         "uniqueName": "Song of Rebirth",
         "uniques": [
+			"Baltic <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"[+1 Culture] from every specialist [in all cities]",
 			"[+1 Happiness] from every specialist [in all cities] <during a Golden Age>",
 			"Instantly gain [+15] [Golden Age points] <upon expending a [Great Person] unit> <(modified by game speed)>"
@@ -385,6 +393,7 @@
 
         "uniqueName": "Authenticité",
         "uniques": [
+			"Central African <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"[+1 Culture, +2 Production] per [3] social policies adopted",
 			"[+10]% Strength <vs [Melee] units> <in [your] tiles>"
 		], 
@@ -441,6 +450,7 @@
 
         "uniqueName": "The Pirate Utopia",
         "uniques": [
+			"Pirate <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"Adopt [Freedom] <upon entering the [Industrial era]>",
 			"[+20]% Production when constructing [Water] units [in all coastal cities]",
 			"Earn [50]% of killed [{Military} {Water}] unit's [Strength] as [Golden Age points]"
@@ -496,6 +506,7 @@
 
         "uniqueName": "No Prey, No Pay",
         "uniques": [
+			"Pirate <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"[+25]% Yield from pillaging tiles"
 			"Earn [15]% of the damage done to [City] units as [Gold]",
 			"Earn [25]% of killed [{Military} {Water}] unit's [Strength] as [Gold]"
@@ -553,6 +564,7 @@
 		
         "uniqueName": "Raiders from Japan",
         "uniques": [
+			"Japanese <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"[+10]% Strength <when fighting in [Coastal] tiles>",
 			"[{Military} {Land}] units gain the [Wako Raider] promotion",
 			"[1] Movement point cost to embark <starting from the [Renaissance era]>"
@@ -608,6 +620,7 @@
 
         "uniqueName": "The Six Fleets",
         "uniques": [
+			"East Asian <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"[3] Unit Supply per [6] population [in puppeted cities]",
 			"[2] Unit Supply per [6] population [in annexed cities]",
 			"All newly-trained [Water] units [in all coastal cities] receive the [Raider] promotion <during a Golden Age>"
@@ -663,6 +676,7 @@
 
         "uniqueName": "Pirate Queen of the Western Seas",
         "uniques": [
+			"Maghrebi <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"[Water] units gain the [Coastal Raider I] promotion",
 			"[+1 Gold, +1 Faith] from every specialist [in all cities]",
 			"[+15]% Strength <for [Military] units> <in cities with a [foreign] religion>"
@@ -719,6 +733,7 @@
 		
         "uniqueName": "The Republic of Pirates"
         "uniques": [
+			"Pirate <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"[Melee Water] units gain the [Ship Robber] promotion <hidden from users>",
 			"Comment [Melee Water units may capture killed Water units with 10% chance]"
 			"Receive [+50]% Gold from Barbarian encampments and pillaging Cities",
@@ -778,6 +793,7 @@
 		
         "uniqueName": "Pirates of the Great Green"
         "uniques": [
+			"Mediterranean <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"Starts with [Sailing]",
 			"[+1] Movement <for [Embarked] units>",
 			"[+50]% Yield from pillaging tiles <on foreign continents>",
@@ -831,6 +847,7 @@
 		
         "uniqueName": "Nurse to All Rebellions"
         "uniques": [
+			"Celtic <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"[Great Admiral] is earned [+50]% faster",
 			"Comment [Military units gain 10 XP upon losing at least 20 HP in a single attack]",
 			"[Military] units gain the [Umhaill Pirate] promotion <hidden from users>",
@@ -889,6 +906,7 @@
 		
         "uniqueName": "Lord of the Imperial Legacy"
         "uniques": [
+			"East Asian <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"Free [Great General] appears <upon gaining a [Great Admiral] unit>"
 			"Instantly gain [20] [Golden Age points] <upon constructing [Courthouse]>"
         ],
@@ -947,6 +965,7 @@
 		
         "uniqueName": "Golden Sea"
         "uniques": [
+			"Mediterranean <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"[+15]% Strength <in [Holy] cities>",
 			"[+10]% [Gold] [in all coastal cities] <in cities with a [Market]> <hidden from users>",
 			"Comment [+10% [Gold] in all coastal cities with a [Market]]"
@@ -1003,6 +1022,7 @@
 		
         "uniqueName": "Badaadinta Badah"
         "uniques": [
+			"East African <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"When defeating a [Water] unit, earn [0] Gold and recruit it <with [30]% chance> <hidden from users>",
 			"Comment [When defeating a Water unit, capture it with 30% chance]",
 			"Earn [50]% of the damage done to [{Major} {Water}] units as [Gold]"
@@ -1058,6 +1078,7 @@
 		
         "uniqueName": "Pirates of the Strait of Malacca"
         "uniques": [
+			"Southeast Asian <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"[Military] units gain the [Pirate of the Strait of Malacca] promotion <hidden from users>",
 			"Comment [Gain 20-40 [Gold] upon defeating a Military unit]"
         ],
@@ -1109,8 +1130,9 @@
 		
         "uniqueName": "Jómsvíkinga Saga"
         "uniques": [
+			"Nordic <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"[+1 Gold] <for every [[Melee] Units]>",
-			"[+10]% [Production] [in all cities] <for [5] turns> <upon being declared war on by [Major] Civilizations>",
+			"[+10]% [Production] [in all cities] <for [5] turns> <upon being declared war on by [Major] Civilizations>"
 			"[Gold] cost of purchasing [Málamann R] units [-50]% <hidden from users>"
         ],
         "cities": [
@@ -1168,6 +1190,7 @@
 		
         "uniqueName": "Dog People"
         "uniques": [
+			"Mesoamerican <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"[+1] Movement <for [{non-[Civilian]} {non-[Mounted]} {Land}] units>",
 			"[{Military} {Land}] units gain the [Dog Person] promotion"
         ],
@@ -1230,8 +1253,9 @@
 		
         "uniqueName": "Eagles and Ravens"
         "uniques": [
-			"[Melee] units gain the [[Haida] ability] promotion",
-			"[+50]% Strength <for [Melee Water] units> <vs [Land] units> <when attacking>"
+			"Pacific Northwest <Civilopedia link [Tutorials/Starting Bonuses]>",
+			"[Melee] units gain the [[Haida] ability] promotion"
+			"[+50]% Strength <for [Melee Water] units> <vs [Land] units> <when attacking>",
         ],
         "cities": [
 			"SGang Gwaay Llnagaay", "Xaayna Llnagaay", "HlGaagilda Llnagaay", "Hlḵinul Llnagaay", "Gaw Tlagée", 
@@ -1287,6 +1311,7 @@
 		
         "uniqueName": "Etepe Oti"
         "uniques": [
+			"Amazonian <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"Gain control over [{non-[Major]} {Jungle}] tiles in a [4]-tile radius <upon building a [Camp] improvement> <in this city>",
 			"Gain control over [{non-[Major]} {Jungle}] tiles in a [4]-tile radius <upon building a [Plantation] improvement> <in this city>",
 			"Gain control over [{non-[Major]} {Jungle}] tiles in a [4]-tile radius <upon building a [Lumber mill] improvement> <in this city>"
@@ -1343,6 +1368,7 @@
 		
         "uniqueName": "Maize-Based Agriculture"
         "uniques": [
+			" <Civilopedia link [Tutorials/Starting Bonuses]>",
 			""
         ],
         "cities": [
@@ -1397,8 +1423,9 @@
 		
         "uniqueName": "Ñuu Savi"
         "uniques": [
+			"Mesoamerican <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"Gain [10]-[30] [Culture] <upon conquering a city>",
-			"Comment [Gain 1 free anti-cavalry unit for every 5 Cities upon declaring war on Major Civilizations]",
+			"Comment [Gain 1 free anti-cavalry unit for every 5 Cities upon declaring war on Major Civilizations]"
 			"[1] free [Zandaru R] units appear <for every [5] [Cities]> <upon declaring war on [Major] Civilizations> <after discovering [Bronze Working]> <before discovering [Civil Service]> <hidden from users>",
 			"[1] free [Pikeman] units appear <for every [5] [Cities]> <upon declaring war on [Major] Civilizations> <after discovering [Civil Service]> <before discovering [Metallurgy]> <hidden from users>",
 			"[1] free [Lancer] units appear <for every [5] [Cities]> <upon declaring war on [Major] Civilizations> <after discovering [Metallurgy]> <before discovering [Combined Arms]> <hidden from users>"
@@ -1451,11 +1478,12 @@
 		
         "uniqueName": "Where One Becomes a God"
         "uniques": [
-			"[+1] population [in this city] <upon constructing [{non-[Palace]} {Wonder}]>",
+			"Mesoamerican <Civilopedia link [Tutorials/Starting Bonuses]>",
+			"[+1] population [in this city] <upon constructing [{non-[Palace]} {Wonder}]>"
 			"Comment [Allied City-States provide [Culture], [Faith], [Gold], and [Production] equal to [+20]% of what they produce for themselves]",
-			"Allied City-States provide [Production] equal to [+15]% of what they produce for themselves <hidden from users>",
-			"Allied City-States provide [Culture] equal to [+15]% of what they produce for themselves <hidden from users>",
-			"Allied City-States provide [Food] equal to [+15]% of what they produce for themselves <hidden from users>",
+			"Allied City-States provide [Production] equal to [+15]% of what they produce for themselves <hidden from users>"
+			"Allied City-States provide [Culture] equal to [+15]% of what they produce for themselves <hidden from users>"
+			"Allied City-States provide [Food] equal to [+15]% of what they produce for themselves <hidden from users>"
 			"Allied City-States provide [Faith] equal to [+15]% of what they produce for themselves <hidden from users>"
         ],
         "cities": [
@@ -1512,6 +1540,7 @@
 		
         "uniqueName": "Lake Titicaca Basin"
         "uniques": [
+			"Andean <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"[+2 Faith, +2 Science] from every [Lakes]",
 			"[-50]% construction time for [Farm] improvements"
         ],
@@ -1564,6 +1593,7 @@
 		
         "uniqueName": "¯\_(ツ)_/¯"
         "uniques": [
+			"Mesoamerican <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"Militaristic City-States grant units [2] times as fast when you are at war with a common nation"
         ],
         "cities": [
@@ -1615,6 +1645,7 @@
 		
         "uniqueName": "Teaching the Clay to Lie"
         "uniques": [
+			"Mesoamerican <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"[+1 Culture] <in cities connected to the capital>",
 			"Comment [[+1 Production] in cities not connected to the capital]",
 			"[-1 Production] <in cities connected to the capital> <hidden from users>",
@@ -1671,6 +1702,7 @@
 		
         "uniqueName": "Cradle of Engineering"
         "uniques": [
+			"Andean <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"[+2 Food] from each Trade Route",
 			"Comment [[+20]% Production when constructing [defensive] buildings [in all cities]]",
 			"[+20]% Production when constructing [Walls] buildings [in all cities] <hidden from users>",
@@ -1724,6 +1756,7 @@
 		
         "uniqueName": "Be'ena' Za'a"
         "uniques": [
+			"Mesoamerican <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"Instantly gain [5] [Faith] <upon discovering [All] technology>",
 			"[Faith] cost of purchasing [Copa Pitào R] units [-30]% <in [Hill] tiles>",
 			"[Faith] cost of purchasing [Inquisitor] units [-30]% <in [Hill] tiles>"
@@ -1780,6 +1813,7 @@
 		
         "uniqueName": "The Falling Sky"
         "uniques": [
+			"Amazonian <Civilopedia link [Tutorials/Starting Bonuses]>",
         ],
         "cities": [
 			"Tayariteri", "Shuimuiteri", "Patahamateri", "Hasupuweteri", "Hiomisiteri", 
@@ -1840,6 +1874,7 @@
 		
         "uniqueName": ""
         "uniques": [
+			" <Civilopedia link [Tutorials/Starting Bonuses]>",
         ],
         "cities": [
 			"", "", "", "", "",
@@ -1899,6 +1934,7 @@
 		
         "uniqueName": "E Mare Libertas"
         "uniques": [
+			"British <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"Cannot build [Settler] units",
 			"Enables embarkation for land units",
 			"Enables [all] units to enter ocean tiles",
@@ -1947,6 +1983,7 @@
 		
         "uniqueName": "Amaze Others With One Cry"
         "uniques": [
+			"East Asian <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"[+10]% [Culture] [in puppeted cities]",
 			"[+1] Movement <for [Great General] units> <when at war>",
 			"[-15]% construction time for [all] improvements <in [Fresh water] tiles>"
@@ -2006,9 +2043,10 @@
 		
         "uniqueName": "Giant of Africa"
         "uniques": [
+			"West African <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"[+2 Food, +2 Faith] per [5] population [in all cities]",
-			//"[+2]% [Food] [in all cities] <for every [5] []>",
-			//"[+2]% [Faith] [in all cities] <for every [5] []>",
+			//"[+2]% [Food] [in all cities] <for every [5] [Population]>",
+			//"[+2]% [Faith] [in all cities] <for every [5] [Population]>",
 			"[+2 Production] [in all cities] <for every [Owned [{improved} {Oil}] Tiles]>",
         ],
         "cities": [
@@ -2066,6 +2104,7 @@
 		
         "uniqueName": "Ahia Attack"
         "uniques": [
+			"West African <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"[+100]% [Oil] resource production <when at war>",
 			"[+1 Gold, +1 Production] from every [Strategic resource] <when at war>",
 			"[+75]% Yield from every [Improvement] <in tiles adjacent to [pillaged] tiles>"
@@ -2125,6 +2164,7 @@
 		
         "uniqueName": "Proletarian Dictatorship"
         "uniques": [
+			"Slavic <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"Comment [Can build [Stone Works], [Windmill], [Forge], and [Factory] regardless of resource and terrain requirements]"
         ],
         "cities": [
@@ -2184,6 +2224,7 @@
 		
         "uniqueName": "People Over Property"
         "uniques": [
+			"Anglo-American <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"[-2 Food] [in all cities]",
 			"[+1 Food] from each Trade Route",
 			"[+2 Food] [in all cities] <in cities connected to the capital>",
@@ -2244,6 +2285,7 @@
 		
         "uniqueName": "Mother Anarchy Loves Her Sons"
         "uniques": [
+			"Slavic <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"[{Military} {Land}] units gain the [Mother Anarchy] promotion <hidden from users>",
 			"Comment [Military Land units gain 1 XP upon turn end in Enemy Land tiles]",
 			"Comment [Military Land units gain control over 1 unowned tile upon being promoted]"
@@ -2303,6 +2345,7 @@
 		
         "uniqueName": "Le Cri du Peuple"
         "uniques": [
+			"French <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"[+2 Culture] from all [Gold] buildings",
 			"[+2 Culture] from all [Courthouse] buildings",
 			"[+1] Movement <for [{Military} {Land}] units> <when number of [[Razing] Cities] is more than [0]>"
@@ -2362,6 +2405,7 @@
 		
         "uniqueName": "General League of Koreans"
         "uniques": [
+			"East Asian <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"Comment [+1% [Food] for every 2 cities connected to capital]",
 			"[+4 Culture] <for every [Adopted [Voluntarism] Policies]>"
 			"[+1]% [Food] <for every [2] [[in all cities connected to capital] Cities]> <hidden from users>",
@@ -2416,6 +2460,7 @@
 		
         "uniqueName": "Independence, Freedom, Homeland"
         "uniques": [
+			"Iranic <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"Comment [+25% XP gained from combat for Military units from the previous era]",
 			"[+25]% XP gained from combat <for [{Ancient era} {Military}] units> <during the [Classical era]> <hidden from users>",
 			"[+25]% XP gained from combat <for [{Classical era} {Military}] units> <during the [Medieval era]> <hidden from users>",
@@ -2483,6 +2528,7 @@
 		
         "uniqueName": "Tulip Revolution"
         "uniques": [
+			"Steppe <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"[Gold] cost of purchasing [all] buildings [-33]% <during a Golden Age>"
         ],
         "cities": [
@@ -2495,16 +2541,14 @@
 			"Tokmol", "Toktogul"
         ]
 		"spyNames": [
-			"Roza", 
-			"Almazbek", 
-			"Felix", 
-			"Jumabek", 
-			"Abdoujapar", 
-			"Abdygany", 
-			"Anatoly", 
-			"Ishenbai", 
-			"", 
-			""
+			"Roza",
+			"Almazbek",
+			"Felix",
+			"Jumabek",
+			"Abdoujapar",
+			"Abdygany",
+			"Anatoly",
+			"Ishenbai"
 		]
     },
     {
@@ -2541,6 +2585,7 @@
 		
         "uniqueName": "Ruhnama"
         "uniques": [
+			"Steppe <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"[+2 Culture] from every [Artist]",
 			"Empire enters golden age <upon expending a [Great Artist] unit>"
         ],
@@ -2600,6 +2645,7 @@
 		
         "uniqueName": "Strength in Justice"
         "uniques": [
+			"Steppe <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"Comment [+5% growth in capital for every new era]",
 			"[+5]% growth [in capital] <starting from the [Classical era]> <hidden from users>",
 			"[+5]% growth [in capital] <starting from the [Medieval era]> <hidden from users>",
@@ -2669,6 +2715,7 @@
 		
         "uniqueName": "Nurly Zhol"
         "uniques": [
+			"Steppe <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"[-25]% maintenance on road & railroads",
 			"[+2 Science] from [Strategic resource] tiles [in all cities]"
         ],
@@ -2690,8 +2737,7 @@
 			"Bilak", 
 			"Yamak", 
 			"Ludmilla", 
-			"Bilo", 
-			""
+			"Bilo"
 		]
     },
     {
@@ -2728,6 +2774,7 @@
 		
         "uniqueName": "Rex Rutheniae"
         "uniques": [
+			"Slavic <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"[+2 Culture] from each Trade Route",
 			"All newly-trained [Mounted] units [in all cities] receive the [March] promotion <upon declaring friendship> <for [4] turns>"
         ],
@@ -2782,10 +2829,11 @@
 		
 		"outerColor": [1, 97, 61],
 		"innerColor": [25, 183, 240],
-		"style": "Slavic",
+		"style": "Baltic",
 		
         "uniqueName": "Land of Rain"
         "uniques": [
+			"Baltic <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"[+1 Food] from [Vegetation] tiles [in all cities]",
 			"[+1 Food] from [Fresh Water] tiles [in all cities]"
         ],
@@ -2844,6 +2892,7 @@
 		
         "uniqueName": "Wine Giant"
         "uniques": [
+			"Mediterranean <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"[+100]% [Wine] resource production",
 			"[+2 Culture] from [{improved} {Wine}] tiles [in all cities]"
         ],
@@ -2902,6 +2951,7 @@
 		
         "uniqueName": ""
         "uniques": [
+			"Germanic <Civilopedia link [Tutorials/Starting Bonuses]>",
         ],
         "cities": [
 			"", "", "", "", "",
@@ -2957,6 +3007,7 @@
 		
         "uniqueName": "First-born Colonies"
         "uniques": [
+			"Mediterranean <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"Free [Worker] appears <upon constructing [Harbor]> <on foreign continents>",
 			"[+25]% Production when constructing [Settler] units [in all cities] <for [5] turns> <upon declaring friendship>"
         ],
@@ -3017,6 +3068,7 @@
 		
         "uniqueName": "July Crisis"
         "uniques": [
+			"Slavic <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"[+10]% Production when constructing [all] buildings [in all cities] <upon declaring friendship> <for [6] turns>",
 			"[+10]% Production when constructing [all] units [in all cities] <upon declaring a defensive pact> <for [6] turns>",
         ],
@@ -3075,6 +3127,7 @@
 		
         "uniqueName": "Order of Danilo"
         "uniques": [
+			"Slavic <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"Gain a free [Walls] [in all cities] <in [Hill] tiles>",
 			"Instantly gain [25] [Golden Age points] <upon declaring friendship>"
         ],
@@ -3132,6 +3185,7 @@
 		
         "uniqueName": "Nderi, Detrya, Adhteu"
         "uniques": [
+			"Mediterranean <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"[+20]% City Strength from defensive buildings <in [all] cities> <with a garrison> <hidden from users>",
 			"Comment [+20% City Strength from defensive buildings in all cities with a garrison]",
 			"New [Military] units start with [15] XP [in all cities] <upon declaring friendship> <for [5] turns>"
@@ -3193,6 +3247,7 @@
 		
         "uniqueName": "Pravda Vítězí"
         "uniques": [
+			"Slavic <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"[+2 Science] from every [Engineer]",
 			"[+2 Production] from every [Scientist]",
 			"[+2 Science] from [Manufactory] tiles [in all cities]",
@@ -3260,6 +3315,7 @@
 		
         "uniqueName": "Fortress of Socialism"
         "uniques": [
+			"Mediterranean <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"Instantly gain [10] [Culture] <upon constructing [Walls] [in all cities]>",
 			"Instantly gain [10] [Culture] <upon constructing [Castle] [in all cities]>",
 			"Instantly gain [10] [Culture] <upon constructing [Arsenal] [in all cities]>",
@@ -3320,6 +3376,7 @@
 		
         "uniqueName": "Bled Agreement"
         "uniques": [
+			" <Civilopedia link [Tutorials/Starting Bonuses]>",
         ],
         "cities": [
 			"Budapest", "Debrecen", "Szeged", "Miskolc", "Pecs",
@@ -3377,6 +3434,7 @@
 		
         "uniqueName": "Qanemciq"
         "uniques": [
+			"Polar <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"[+30]% [Gold] [in all cities] <on foreign continents>",
 			"[+50]% Yield from every [Improvement] <in [Snow] tiles>",
 			"[+50]% Yield from every [Improvement] <in [Tundra] tiles>"
@@ -3433,6 +3491,7 @@
 
         "uniqueName": "Breadbasket of Africa",
         "uniques": [
+			"British <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"[+1 Food] from every [Wheat]",
 			"[+1 Food] from every [Plains] <during a Golden Age>"
 		],
@@ -3490,6 +3549,7 @@
 		
         "uniqueName": "Letter to President Pierce"
         "uniques": [
+			"Pacific Northwest <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"[+1 Culture] from [unimproved] tiles [in all cities]",
 			"[-20]% Production when constructing [Settler] units [in all cities]",
 			"Gain a free [Lelum R] [in capital] <upon discovering [Optics] technology>"
@@ -3550,6 +3610,7 @@
 		
         "uniqueName": "Tancoa"
         "uniques": [
+			"Woodlands <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"[+1 Culture] from [Bison] tiles [in all cities]",
 			"[+1 Food, +1 Culture] [in this city] <in tiles adjacent to [River] tiles>"
         ],
@@ -3608,6 +3669,7 @@
 		
         "uniqueName": "Dayton Agreement"
         "uniques": [
+			"Slavic <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"[+15]% [Happiness] <in cities with a [foreign] religion>"
         ],
         "cities": [
@@ -3660,6 +3722,7 @@
 		
         "uniqueName": "Land of a Thousand Islands"
         "uniques": [
+			"Slavic <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"[+10]% [Gold] [in all coastal cities]",
 			"[+10]% [Gold] [in all cities] <after discovering [Flight]>",
 			"[+10]% [Culture] [in all cities] <after discovering [Flight]>"
@@ -3715,6 +3778,7 @@
 		
         "uniqueName": "Lightning Over the Tatras"
         "uniques": [
+			"Slavic <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"No Maintenance costs for improvements in [Hill] tiles",
 			"Instantly gain [10] [Culture] <upon entering a [Ancient ruins] tile>",
 			"[Land] units gain the [Slovakian Lightning] promotion <hidden from users>"
@@ -3763,6 +3827,7 @@
 		
         "uniqueName": "The Sunny Side of the Alps"
         "uniques": [
+			"Slavic <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"[+25]% [Culture] [in all cities] <with [1] to [1] neighboring [Mountain] tiles> <hidden from users>",
 			"Comment [+25% [Culture] in all cities with a neighboring [Mountain] tile]"
         ],
@@ -3821,6 +3886,7 @@
 		
         "uniqueName": "Antiquization"
         "uniques": [
+			"Slavic <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"[Great General] is earned [50]% faster",
 			"[+2 Culture] from all [Heroic Epic] buildings",
 			"Comment [[+1 Culture] from all [Heroic Epic] buildings for every era after the [Classical era]]",
@@ -3888,6 +3954,7 @@
 		
         "uniqueName": "Penitential Warfare"
         "uniques": [
+			"Crusader <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"Earn [75]% of killed [{Military} {Land}] unit's [Strength] as [Faith] <on foreign continents>"
         ],
         "cities": [
@@ -3944,6 +4011,7 @@
 		
         "uniqueName": ""
         "uniques": [
+			"Crusader <Civilopedia link [Tutorials/Starting Bonuses]>",
         ],
         "cities": [
 			"Tripoli ", "Mont Ferrand", "Calmont", "Nephin", "Boutron",
@@ -3998,6 +4066,7 @@
 		
         "uniqueName": ""
         "uniques": [
+			"Crusader <Civilopedia link [Tutorials/Starting Bonuses]>",
         ],
         "cities": [
 			"", "", "", "", "",
@@ -4052,6 +4121,7 @@
 		
         "uniqueName": ""
         "uniques": [
+			"Crusader <Civilopedia link [Tutorials/Starting Bonuses]>",
         ],
         "cities": [
 			"", "", "", "", "",
@@ -4104,6 +4174,7 @@
 
         "uniqueName": "Kishomon",
         "uniques": [
+			"Japanese <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"Comment [Military Land units ignore Zone of Control]",
 			"[+2] Movement <in [Forest] tiles> <for [Ranged] units>",
 			"[+2] Movement <in [Jungle] tiles> <for [Ranged] units>",
@@ -4164,6 +4235,7 @@
 
         "uniqueName": "Lotus Island",
         "uniques": [
+			"East Asian <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"Cannot build [Settler] units",
 			"[+50]% Golden Age length",
 			"[+2 Culture] from all [Gold] buildings"
@@ -4215,6 +4287,7 @@
 
         "uniqueName": "Fragrant Harbour",
         "uniques": [
+			"East Asian <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"Cannot build [Settler] units",
 			"[+1 Food] from each Trade Route",
 			"[+2 Culture] from every [Lighthouse]",
@@ -4268,6 +4341,7 @@
 		
         "uniqueName": "Black Sands"
         "uniques": [
+			"Iranic <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"[+1 Food] from every [Oasis]",
 			"[+2 Faith] from each Trade Route",
 			"[+1 Culture] from every [{improved} {Luxury resource}]"
@@ -4327,6 +4401,7 @@
 		
         "uniqueName": "The Celts of Iberia"
         "uniques": [
+			"Iberian <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"[Great Artist] is earned [25]% faster <in cities connected to the capital>",
 			"Comment [[+1 Culture] in capital for every 5 Military Land Units (capped at [+12 Culture])]",
 			"[+1 Culture] [in capital] <for every [5] [[{Military} {Land}] Units]> <when number of [[{Military} {Land}] Units] is less than [60]> <hidden from users>",
@@ -4389,6 +4464,7 @@
 		
         "uniqueName": "Legacy of Teutoburg Forest"
         "uniques": [
+			"Germanic <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"[+50]% Strength <vs [City-States]>",
 			"When defeating a [Barbarian] unit, earn [0] Gold and recruit it <with [50]% chance> <hidden from users>",
 			"Comment [When defeating a [Barbarian] unit, recruit it with 50% chance]"
@@ -4448,6 +4524,7 @@
 		
         "uniqueName": "Hallstatt Culture"
         "uniques": [
+			"Celtic <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"[+1 Culture] from every [Mine]",
 			"[+10]% Strength <for [{Military} {Land}] units> <when adjacent to a [{Military} {Land}] unit>"
         ],
@@ -4504,10 +4581,11 @@
 		
 		"outerColor": [182, 0, 81],
 		"innerColor": [0, 0, 0],
-		"style": "Slavic",
+		"style": "Germanic",
 		
         "uniqueName": "Couronian Colonization"
         "uniques": [
+			"Germanic <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"[+2] Movement <for [{Embarked} {Settler}] units>",
 			"[+50]% Production when constructing [Settler] units [in capital] <when number of [Cities] is less than [3]>",
         ],
@@ -4564,6 +4642,7 @@
 		
         "uniqueName": "Matriarchal Confederation"
         "uniques": [
+			"Iranic <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"Earn [20]% of the damage done to [Military] units as [Culture]",
 			"May buy [Shrine] buildings for [50] [Culture] [in all cities]",
 			"May buy [Temple] buildings for [125] [Culture] [in all cities]",
@@ -4626,6 +4705,7 @@
 		
         "uniqueName": "City Inside the Moat"
         "uniques": [
+			"West African <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"[+5]% City Strength from defensive buildings <in cities with a [Walls]>",
 			"[+5]% City Strength from defensive buildings <in cities with a [Castle]>",
 			"[+5]% City Strength from defensive buildings <in cities with a [Arsenal]>",
@@ -4686,6 +4766,7 @@
 		
         "uniqueName": "Orishas"
         "uniques": [
+			"West African <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"Comment [Pantheons provide +100% of their stat yield]",
 			"[+1 Culture] from every [Shrine] <in cities following our religion> <after adopting [Ancestor Worship]> <hidden from users>",
 			"[+1 Faith] from [Tundra] tiles without [Forest] [in cities following our religion] <after adopting [Dance of the Aurora]> <hidden from users>",
@@ -4762,6 +4843,7 @@
 		
         "uniqueName": ""
         "uniques": [
+			"West African <Civilopedia link [Tutorials/Starting Bonuses]>",
         ],
         "cities": [
 			"Ubini", "Udo", "Umoghumwun", "Ilé-Ifè", "Lagos", 
@@ -4821,6 +4903,7 @@
 		
         "uniqueName": "Pagan Trinity",
         "uniques": [
+			"Baltic <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"Comment [[+1 Faith, +2 Culture] in capital from the first 3 Holy Cities of all Civilizations]",
 			"[+1 Faith, +2 Culture] [in capital] <when number of [[Holy] Cities of [all] Civilizations] is equal to [1]> <hidden from users>",
 			"[+2 Faith, +4 Culture] [in capital] <when number of [[Holy] Cities of [all] Civilizations] is equal to [2]> <hidden from users>",
@@ -4879,10 +4962,11 @@
 		
 		"outerColor": [198, 53, 38],
 		"innerColor": [244, 184, 125],
-		"style": "East Asian",
+		"style": "Himalayan",
 		
         "uniqueName": "Valley of the Eagle"
         "uniques": [
+			"Himalayan <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"[+2 Faith] from [Mountain] tiles [in all cities]",
 			"Comment [+5 city Health in all cities in [Hill] tiles]",
 			"Gain a free [+5 City Health R] [in all cities] <in [Hill] tiles> <hidden from users>"
@@ -4943,6 +5027,7 @@
 		
         "uniqueName": "Path to Doricheon"
         "uniques": [
+			"East Asian <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"[+2 Faith] from every [Academy]",
 			"Comment [Resting point for Influence with City-States is increased by 1 for every 5 Researched Technologies]",
 			"Resting point for Influence with City-States is increased by [1] <for every [5] [Researched [all] Technologies]> <hidden from users>"
@@ -5003,6 +5088,7 @@
 		
         "uniqueName": "Eternal Rejoice"
         "uniques": [
+			"East Asian <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"[+2 Faith] from every [Farm] <in [Hill] tiles>",
 			"[+1 Faith] from every [Farm] <in [non-[Hill]] tiles>",
 			"[-5]% Culture cost of natural border growth [in all cities]",
@@ -5067,6 +5153,7 @@
 		
         "uniqueName": "Seogi"
         "uniques": [
+			"East Asian <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"[+2 Culture] from every [Courthouse]",
 			"[-50]% Unhappiness from [Population] [in annexed cities]",
 			"Comment [[+2 Culture] for every city of Major Civilizations following our religion]"
@@ -5128,6 +5215,7 @@
 
         "uniqueName": "Contempt of the Worldly",
         "uniques": [
+			"Mediterranean <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"Comment [+2 Artist slots in [Palace]]",
 			"[+1 Culture] from each Trade Route",
 			"Empire enters golden age <upon expending a [Great Prophet] unit>"
@@ -5187,6 +5275,7 @@
 
         "uniqueName": "Compagna Communis",
         "uniques": [
+			"Mediterranean <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"[Great Admiral] is earned [25]% faster",
 			"[+2 Gold] from each Trade Route",
 			"[+1 Gold] from [Trading post] tiles [in all cities]"
@@ -5250,6 +5339,7 @@
 
         "uniqueName": "",
         "uniques": [
+			"Mediterranean <Civilopedia link [Tutorials/Starting Bonuses]>",
 			
 		],
         "cities": [
@@ -5308,6 +5398,7 @@
 
         "uniqueName": "House of Visconti",
         "uniques": [
+			"Mediterranean <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"[-20]% City-State Influence degradation <when at war>",
 			"[Gold] cost of purchasing [all] buildings [-25]% <in [Capital] cities> <when number of [Remaining [{Friendly} {City-State}] Civilizations] is more than [2]>"
 		],
@@ -5365,6 +5456,7 @@
 
         "uniqueName": "Worthy Sign of the City",
         "uniques": [
+			"Mediterranean <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"[Great Admiral] is earned [50]% faster",
 			"[+2 Gold] from every [Harbor] <in [Capital] cities>",
 			"[+2 Gold] from every [Seaport] <in [Capital] cities>",
@@ -5426,6 +5518,7 @@
 
         "uniqueName": "Stato da Màr",
         "uniques": [
+			"Mediterranean <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"[-50]% City-State Influence degradation",
 			"[+15]% Yield from every [Improvement] <in [Capital] cities>",
 			"[+10]% Yield from every [Improvement] <in [{non-[Capital]} {Coastal}] cities>"
@@ -5487,6 +5580,7 @@
 		
         "uniqueName": "Warriors of the Clouds"
         "uniques": [
+			"Andean <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"Comment [Land units may cross [Mountain] tiles]",
 			"Comment [Land units are invisible in [Hill] and [Mountain] tiles]"
 			"Land units may cross [Mountain] tiles after the first [Warrior] is earned <hidden from users>",
@@ -5541,6 +5635,7 @@
 		
         "uniqueName": "The Heart of the World"
         "uniques": [
+			"Andean <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"[+1 Culture, +1 Faith] from every [Mine]",
 			"[+1 Gold, +1 Science] from every [Quarry]"
         ],
@@ -5590,6 +5685,7 @@
 		
         "uniqueName": "Mujaddid"
         "uniques": [
+			"West African <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"[+50]% Yield from every [Improvement] <in tiles adjacent to [Citadel] tiles>",
 			"Comment [-1% Unhappiness from Population in all cities for every Annexed city following our religion (capped at -15%)]",
 			"[-1]% Unhappiness from [Population] [in all cities] <for every [[{Annexed} {in cities following our religion}] Cities]> <when number of [[{Annexed} {in cities following our religion}] Cities] is less than [15]> <hidden from users>",
@@ -5650,6 +5746,7 @@
 		
         "uniqueName": "Great Lord on Top"
         "uniques": [
+			"Andean <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"[+1 Culture] from every specialist [in all cities]",
         ],
         "cities": [
@@ -5708,6 +5805,7 @@
 		
         "uniqueName": "Artisans of Northern Peru"
         "uniques": [
+			"Andean <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"[+1 Gold, +1 Science] from every [Artist]",
 			"[+25]% Production when constructing [Worker] units [in all cities]"
         ],
@@ -5756,10 +5854,11 @@
 		
 		"outerColor": [202, 183, 178],
 		"innerColor": [101, 85, 96],
-		"style": "Aridoamerican",
+		"style": "Oasisamerican",
 		
         "uniqueName": "Dinétah"
         "uniques": [
+			"Oasisamerican <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"[+1 Food] from all [Faith] buildings",
 			"[+1 Food] from all [Culture] buildings <with [1] to [6] neighboring [Desert] tiles>",
 			"[+2 Faith] from [Desert] tiles [in all cities] <in cities with an enhanced religion> <in tiles adjacent to [City center] tiles> <hidden from users>",
@@ -5911,6 +6010,7 @@
 		"defeated": "The victory is yours.",
 		"outerColor": [0, 0, 0],
 		"innerColor": [191, 156, 75],
+		"style": "East Asian",
 		"cities": ["Geumgwan Gaya"]
         "uniques": [
         ],
@@ -5964,6 +6064,7 @@
 
 		"uniqueName": "Sacrificial Captives",
 		"uniques": [
+			"Mesoamerican <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"Earn [100]% of killed [Military] unit's [Strength] as [Culture]"
 		],
 		"cities": [
@@ -6016,6 +6117,7 @@
 
 		"uniqueName": "Great Andean Road",
 		"uniques": [
+			"Andean <Civilopedia link [Tutorials/Starting Bonuses]>",
 			"Units ignore terrain costs when moving into any tile with Hills",
 			"[-50]% maintenance on road & railroads",
 			"No Maintenance costs for improvements in [Hill] tiles"
